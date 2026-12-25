@@ -1,36 +1,205 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🧠 SkillMirror AI
 
-## Getting Started
+### Practice Today. Get Hired Tomorrow.
 
-First, run the development server:
+AI-powered interview preparation platform for students,
+freshers and job seekers.
+
+🌐 [Live Website](https://skillmirror-ai-pi.vercel.app/)
+
+🎯 [Start Interview](https://skillmirror-ai-pi.vercel.app/practice)
+
+📊 [Dashboard](https://skillmirror-ai-pi.vercel.app/dashboard)
+
+---
+
+## 🏆 Hackathon
+
+- Event — Agora Edtech Sprint (HCM)
+- Developer — Abhay Singh
+- Category — EdTech & Artificial Intelligence
+- Status — Deployed MVP
+
+## 💡 Problem Statement
+
+Many students and job seekers struggle with interview
+preparation because of limited access to mentors,
+expensive coaching and a lack of personalized feedback.
+
+## 🚀 Our Solution
+
+SkillMirror AI provides accessible interview practice
+with AI-generated questions, personalized feedback,
+voice interaction and performance tracking.
+
+Users can practice anytime without creating an account.
+
+## ✨ Features
+
+- AI-generated interview questions
+- Custom job roles
+- Beginner, Intermediate and Advanced levels
+- AI-powered answer evaluation
+- Voice-based question playback
+- Optional speech-to-text input
+- Repeat Question functionality
+- Interview timer
+- Performance analytics
+- Interview history
+- PDF report export
+- Backup practice mode
+- Responsive interface
+
+## 🔄 How It Works
+
+1. Choose your preferred job role.
+2. Select your difficulty level.
+3. Answer three interview questions.
+4. Generate your performance report.
+5. Review strengths and improvement suggestions.
+6. Track your progress through the dashboard.
+
+## 🛠️ Technology Stack
+
+| Technology | Purpose |
+|------------|---------|
+| Next.js | Full-stack framework |
+| React | User interface |
+| TypeScript | Application development |
+| Google Gemini | AI questions and evaluation |
+| Web Speech API | Voice interaction |
+| Recharts | Performance analytics |
+| Framer Motion | Animations |
+| Lucide React | Icons |
+| LocalStorage | Interview history |
+| Vercel | Deployment |
+| GitHub | Version control |
+
+## 🛡️ AI Reliability
+
+SkillMirror AI generates three questions in a single
+Gemini request and evaluates the completed interview
+in a second request.
+
+If AI generation becomes unavailable, built-in
+practice questions allow the interview to continue.
+
+If AI evaluation is unavailable, a clearly labelled
+rule-based writing assessment provides basic feedback.
+
+Backup scores measure answer structure and do not
+evaluate technical accuracy. The dashboard currently
+combines both score types.
+
+## 💰 Business Model
+
+SkillMirror AI follows a proposed freemium model.
+
+### Free Plan — ₹0
+
+- Short mock interviews
+- Performance feedback
+- Interview history
+- Voice practice
+- PDF reports
+
+### Pro Plan — ₹299/month (Planned)
+
+- Extended interview sessions
+- Resume-based interview questions
+- Company-specific preparation
+- Advanced analytics
+- Personalized learning roadmaps
+
+### Future Revenue Opportunities
+
+- College and university subscriptions
+- Training institute partnerships
+- Enterprise learning solutions
+
+Paid subscriptions are not currently active.
+
+## 🎯 Target Audience
+
+- College students
+- Fresh graduates
+- Job seekers
+- Career switchers
+- Training institutions
+
+## 💻 Local Installation
+
+Install Node.js, npm and Git.
+
+Clone the repository:
+
+```bash
+git clone https://github.com/asingh58195-design/skillmirror-ai.git
+cd skillmirror-ai
+npm ci
+```
+
+Create a `.env.local` file in the project root:
+
+```env
+GEMINI_API_KEY=your_api_key_here
+GEMINI_MODEL=gemini-3.5-flash-lite
+```
+
+Start the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Production build:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+```
 
-## Learn More
+## 🔒 Privacy and Limitations
 
-To learn more about Next.js, take a look at the following resources:
+- API credentials are handled server-side.
+- Interview history is stored locally in the browser.
+- Interview answers may be sent to Google Gemini.
+- Speech recognition depends on browser support
+  and microphone permissions.
+- AI-generated scores are practice estimates.
+- Voice input may use external speech services.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🔮 Future Roadmap
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- Resume analysis
+- Multilingual interviews
+- AI video interview practice
+- Cloud-based user accounts
+- Personalized learning recommendations
+- College placement dashboards
 
-## Deploy on Vercel
+## 🙏 Acknowledgements
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- Google Gemini API
+- Next.js and React
+- Web Speech API
+- Lucide React
+- Recharts
+- Framer Motion
+- Geist Fonts
+- Vercel
+- GitHub
+- ChatGPT for AI-assisted development and documentation
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 👨‍💻 Developer
+
+**Abhay Singh**
+
+[GitHub Profile](https://github.com/asingh58195-design)
+
+---
+
+Built for Agora Edtech Sprint (HCM).
+
+© 2026 SkillMirror AI
